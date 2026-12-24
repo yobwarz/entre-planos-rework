@@ -77,13 +77,6 @@ As magias incluem **92 truques** e **552 magias com nível**, com opções do 1�
 | Monge | 3 |
 | Paladino | 8 |
 
-
-### Características de apoio
-
-O compêndio **Entre Planos (Config)** contém **901 características e habilidades** e **5 registros de magia**, que dão suporte à organização e ao funcionamento das opções do projeto. Esses registros são apresentados separadamente do catálogo principal.
-
-As quantidades correspondem aos documentos de cada tipo nos compêndios desta versão. A categoria de espécies inclui variantes e linhagens; os números não representam exclusivamente conteúdo inédito ou inteiramente autoral. Consulte as descrições e referências de cada opção para conhecer suas regras e sua origem.
-
 ## Atualizações
 
 Faça backup do mundo antes de atualizar o módulo ou o sistema D&D 5e. Na tela **Módulos adicionais**, use a opção de verificar atualizações e confira os requisitos da nova versão.
