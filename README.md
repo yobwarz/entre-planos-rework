@@ -71,11 +71,12 @@ As magias incluem **92 truques** e **552 magias com nível**, com opções do 1�
 | Druida | 2 |
 | Feiticeiro | 6 |
 | Guerreiro | 10 |
+| Guardião | 2 |
 | Ladino | 1 |
 | Mago | 5 |
 | Monge | 3 |
 | Paladino | 8 |
-| Patrulheiro | 2 |
+
 
 ### Características de apoio
 
