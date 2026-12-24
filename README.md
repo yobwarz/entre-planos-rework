@@ -46,7 +46,7 @@ O módulo disponibiliza conteúdo para uso em mundos D&D 5e. Não instala um mun
 
 ## O que o módulo inclui
 
-O módulo amplia as opções de criação de personagens para campanhas de fantasia e aventuras entre planos. Reúne magias, subclasses, espécies e características, com conteúdo autoral e adaptações de diferentes referências de cenário.
+O módulo amplia as opções de criação de personagens para campanhas de fantasia e aventuras entre planos. Reúne magias, subclasses, espécies e características, com conteúdo autoral e adaptações de diferentes cenários.
 
 ### Conteúdo principal
 Na versão **1.4.4**, o compêndio **Entre Planos** reúne **918 documentos**:
