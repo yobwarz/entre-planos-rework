@@ -86,9 +86,9 @@ Evite incluir dados pessoais ou informações privadas da campanha.
 
 **Projeto e manutenção:** [Yob Warz](https://github.com/yobwarz).
 
-**Apoio ao projeto:** [Patreon do Entre Planos](https://www.patreon.com/c/EntrePlanos). Toda contribuição é opcional.
+**Apoio ao projeto:** [Patreon](https://www.patreon.com/c/EntrePlanos). Toda contribuição é opcional.
 
-**Contato:** torredomagoy1@gmail.com · Discord: yobwarz#2320.
+**Contato:** torredomagoy1@gmail.com · **Discord:** yobwarz#2320.
 
 Entre Planos utiliza como base estrutural Dungeons & Dragons, Quinta Edição, com referência às regras de 2024. A proposta de adaptação de cenários e integração entre planos tem como inspiração os suplementos **Plane Shift**, de **James Wyatt**. A organização de aventuras compartilhadas também toma como referência a **Adventurers League**.
 
