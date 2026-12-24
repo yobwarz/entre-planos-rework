@@ -1,8 +1,10 @@
-# 🌀 Entre Planos (Rework)
+# Entre Planos (Rework)
 
-**Entre Planos** é um projeto de RPG para aventuras compartilhadas, exploração entre planos e construção colaborativa de cenários. Este repositório reúne seu módulo de conteúdo para **Foundry Virtual Tabletop**, utilizado com o sistema **Dungeons & Dragons 5e**.
+**Entre Planos** é um guia de regras para **Aventuras Compartilhadas**, desenvolvido sobre a base de **Dungeons & Dragons (Quinta Edição, 2024)**. O projeto propõe diretrizes para a construção colaborativa de mundos e a gestão de guildas, permitindo que várias mesas joguem em um mesmo universo narrativo.
 
-A proposta é permitir que diferentes mesas participem de um mesmo universo narrativo, com diretrizes comuns para progressão, gestão de guildas e consequências das aventuras.
+Inspirado nos suplementos *Plane Shift*, de James Wyatt, o guia oferece ferramentas para adaptar cenários e integrar diferentes planos de existência. A *Adventurers League* é uma referência para as regras comuns de progressão de personagens, uso de recursos e consequências compartilhadas entre aventuras conduzidas por diferentes mestres.
+
+Cada campanha contribui para um mundo persistente. As escolhas de um grupo podem repercutir nas aventuras das outras mesas e mudar o cenário ao longo do tempo.
 
 ## Requisitos
 
@@ -12,7 +14,7 @@ A proposta é permitir que diferentes mesas participem de um mesmo universo narr
 | Build verificada no manifesto | 13.351 |
 | Sistema D&D 5e (`dnd5e`) | 5.3.0 a 5.3.99 |
 
-Instale o sistema D&D 5e antes de ativar o módulo. Os requisitos correspondem ao manifesto da versão publicada; outras versões podem exigir ajustes.
+Instale o sistema D&D 5e antes de ativar o módulo. O manifesto também recomenda **dnd-livro-jogador**, que fornece magias oficiais vinculadas aos avanços das subclasses; sem esse conteúdo, os vínculos correspondentes podem não estar disponíveis. Os requisitos correspondem ao manifesto da versão publicada; outras versões podem exigir ajustes.
 
 ## Instalação no Foundry
 
@@ -38,7 +40,7 @@ A versão publicada contém dois compêndios, organizados na pasta **Entre Plano
 | Entre Planos | `magias-expandidas` | Itens |
 | Entre Planos (Config) | `config` | Itens |
 
-Após ativar o módulo, abra a aba **Compêndios** para consultar o conteúdo. O pacote também inclui imagens de espécies e arquivos de apresentação das descrições.
+Após ativar o módulo, abra a aba **Compêndios** para consultar o conteúdo. O pacote reúne conteúdo de magias, espécies, subclasses e características, além de retratos de espécies e arquivos de apresentação das descrições.
 
 O módulo disponibiliza conteúdo para uso em mundos D&D 5e. Não instala um mundo de campanha nem substitui o sistema de jogo.
 
@@ -84,6 +86,10 @@ Evite incluir dados pessoais ou informações privadas da campanha.
 
 **Projeto e manutenção:** [Yob Warz](https://github.com/yobwarz).
 
+**Apoio ao projeto:** [Patreon do Entre Planos](https://www.patreon.com/c/EntrePlanos). Toda contribuição é opcional.
+
+**Contato:** torredomagoy1@gmail.com · Discord: yobwarz#2320.
+
 Entre Planos utiliza como base estrutural Dungeons & Dragons, Quinta Edição, com referência às regras de 2024. A proposta de adaptação de cenários e integração entre planos tem como inspiração os suplementos **Plane Shift**, de **James Wyatt**. A organização de aventuras compartilhadas também toma como referência a **Adventurers League**.
 
 Dungeons & Dragons e os materiais de terceiros citados pertencem aos respectivos titulares. Os créditos não implicam vínculo ou endosso.
@@ -93,3 +99,5 @@ Dungeons & Dragons e os materiais de terceiros citados pertencem aos respectivos
 Entre Planos é um conteúdo de fã não oficial. Não foi aprovado nem apoiado pela Wizards of the Coast. Porções do material utilizado são propriedade da Wizards of the Coast. © Wizards of the Coast LLC.
 
 Os direitos sobre os materiais de terceiros permanecem com seus respectivos titulares.
+
+[Política de Conteúdo de Fãs da Wizards of the Coast](https://company.wizards.com/en/legal/fancontentpolicy)
