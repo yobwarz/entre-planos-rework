@@ -19,7 +19,11 @@ Inclui os compêndios fornecidos de itens, personagens, cenas, tabelas, diários
 O arquivo recebido não contém a pasta de imagens e demais recursos `assets`. Referências a esses recursos no mundo original poderão aparecer quebradas. Links internos e macros que dependam do mundo original também precisam ser conferidos no Foundry.
 
 ## Sobre o projeto
+Entre Planos é um guia de regras para Aventuras Compartilhadas, desenvolvido a partir da base estrutural do Dungeons & Dragons (Quinta Edição, 2024). O sistema propõe um conjunto de diretrizes para worldbuilding colaborativo e gestão de guildas, permitindo que múltiplas mesas coexistem dentro de um mesmo universo narrativo compartilhado.
 
-Entre Planos é um guia de regras para aventuras compartilhadas, worldbuilding colaborativo e gestão de guildas, baseado em Dungeons & Dragons.
+Inspirado nos suplementos Planeshift, de James Wyatt, este guia oferece ferramentas para adaptação de cenários e integração de diferentes planos de existência. Assim como na Adventurers League, estabelece normas comuns para progressão de personagens, uso de recursos e impacto coletivo das ações dos jogadores, garantindo consistência e equilíbrio entre aventuras conduzidas por diferentes Mestres.
 
-Conteúdo de fã não oficial, sem aprovação ou apoio da Wizards of the Coast. Porções do material usado são propriedade da Wizards of the Coast.
+O objetivo central do Entre Planos é criar um ecossistema de jogo no qual cada campanha individual contribui para o desenvolvimento de um mundo persistente e interconectado, em que as escolhas feitas por um grupo de aventureiros podem reverberar em todo o cenário.
+
+Entre Planos é um conteúdo de fã não oficial permitido sob a política de conteúdo de fãs. Não foi aprovado/apoiado pela Wizards. Porções do material usado são propriedade da Wizards of the Coast. ©Wizards of the Coast LLC.”
+st.
