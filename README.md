@@ -44,6 +44,46 @@ Após ativar o módulo, abra a aba **Compêndios** para consultar o conteúdo. O
 
 O módulo disponibiliza conteúdo para uso em mundos D&D 5e. Não instala um mundo de campanha nem substitui o sistema de jogo.
 
+## O que o módulo inclui
+
+O módulo amplia as opções de criação e desenvolvimento de personagens para campanhas de fantasia e aventuras entre planos. Reúne magias, subclasses, espécies e características, com conteúdo autoral e adaptações de diferentes referências de cenário.
+
+### Conteúdo principal
+
+Na versão **1.4.4**, o compêndio **Entre Planos** reúne **918 documentos**:
+
+| Conteúdo | Quantidade |
+|---|---:|
+| Subclasses | **57** |
+| Magias, incluindo truques | **644** |
+| Opções de espécies, incluindo variantes e linhagens | **123** |
+| Características e habilidades | **94** |
+
+As magias incluem **92 truques** e **552 magias com nível**, com opções do 1º ao 10º nível. As magias de 10º nível fazem parte das regras expandidas do projeto.
+
+### Subclasses por classe
+
+| Classe | Subclasses |
+|---|---:|
+| Bárbaro | 6 |
+| Bardo | 3 |
+| Bruxo | 6 |
+| Clérigo | 5 |
+| Druida | 2 |
+| Feiticeiro | 6 |
+| Guerreiro | 10 |
+| Ladino | 1 |
+| Mago | 5 |
+| Monge | 3 |
+| Paladino | 8 |
+| Patrulheiro | 2 |
+
+### Características de apoio
+
+O compêndio **Entre Planos (Config)** contém **901 características e habilidades** e **5 registros de magia**, que dão suporte à organização e ao funcionamento das opções do projeto. Esses registros são apresentados separadamente do catálogo principal.
+
+As quantidades correspondem aos documentos de cada tipo nos compêndios desta versão. A categoria de espécies inclui variantes e linhagens; os números não representam exclusivamente conteúdo inédito ou inteiramente autoral. Consulte as descrições e referências de cada opção para conhecer suas regras e sua origem.
+
 ## Atualizações
 
 Faça backup do mundo antes de atualizar o módulo ou o sistema D&D 5e. Na tela **Módulos adicionais**, use a opção de verificar atualizações e confira os requisitos da nova versão.
