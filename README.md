@@ -10,8 +10,8 @@ Cada campanha contribui para um mundo persistente. As escolhas de um grupo podem
 
 | Componente | Compatibilidade declarada |
 |---|---|
-| Foundry VTT | Versão 13, a partir da build 13.347 |
-| Build verificada no manifesto | 13.351 |
+| Foundry VTT | Versão 13 |
+| Build | 13.351 |
 | Sistema D&D 5e (`dnd5e`) | 5.3.0 a 5.3.99 |
 
 Instale o sistema D&D 5e antes de ativar o módulo. O manifesto também recomenda **dnd-livro-jogador**, que fornece magias oficiais vinculadas aos avanços das subclasses; sem esse conteúdo, os vínculos correspondentes podem não estar disponíveis. Os requisitos correspondem ao manifesto da versão publicada; outras versões podem exigir ajustes.
