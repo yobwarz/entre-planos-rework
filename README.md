@@ -50,18 +50,18 @@ O módulo disponibiliza conteúdo para uso em mundos D&D 5e. Não instala um mun
 O módulo amplia as opções de criação de personagens para campanhas de fantasia e aventuras entre planos. Reúne magias, subclasses, espécies e características, com conteúdo autoral e adaptações de diferentes cenários.
 
 ### Conteúdo principal
-Na versão **1.5.3**, o compêndio **Entre Planos** reúne **1.199 documentos**:
+Na versão **1.6.0**, o compêndio **Entre Planos** reúne **1.405 documentos**:
 
 | Conteúdo | Quantidade |
 |---|---:|
 | Subclasses | **57** |
-| Magias, incluindo truques | **644** |
+| Magias, incluindo truques | **850** |
 | Opções de espécies, incluindo variantes e linhagens | **123** |
 | Características, talentos e dádivas | **375** |
 
 Os 375 registros de características se dividem em **94 características de espécie**, **212 talentos** e **69 dádivas sobrenaturais**.
 
-As magias incluem **92 truques** e **552 magias com nível**, com opções do 1º ao 10º nível. As magias de 10º nível fazem parte das regras expandidas do projeto.
+As magias incluem **129 truques** e **721 magias com nível**, com opções do 1º ao 10º nível. As magias de 10º nível fazem parte das regras expandidas do projeto.
 
 ### Registros de apoio
 
