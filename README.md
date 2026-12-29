@@ -11,7 +11,8 @@ Cada campanha contribui para um mundo persistente. As escolhas de um grupo podem
 | Componente | Compatibilidade |
 |---|---|
 | Foundry VTT | Versão 13 |
-| Build | 13.351 |
+| Build mínima | 13.347 |
+| Build verificada | 13.351 |
 | Sistema D&D 5e (`dnd5e`) | 5.3.0 a 5.3.99 |
 
 Instale o sistema D&D 5e antes de ativar o módulo. O manifesto também recomenda **dnd-livro-jogador**, que fornece magias oficiais vinculadas aos avanços das subclasses; sem esse conteúdo, os vínculos correspondentes podem não estar disponíveis. Os requisitos correspondem ao manifesto da versão publicada; outras versões podem exigir ajustes.
@@ -49,16 +50,22 @@ O módulo disponibiliza conteúdo para uso em mundos D&D 5e. Não instala um mun
 O módulo amplia as opções de criação de personagens para campanhas de fantasia e aventuras entre planos. Reúne magias, subclasses, espécies e características, com conteúdo autoral e adaptações de diferentes cenários.
 
 ### Conteúdo principal
-Na versão **1.4.4**, o compêndio **Entre Planos** reúne **918 documentos**:
+Na versão **1.5.3**, o compêndio **Entre Planos** reúne **1.199 documentos**:
 
 | Conteúdo | Quantidade |
 |---|---:|
 | Subclasses | **57** |
 | Magias, incluindo truques | **644** |
 | Opções de espécies, incluindo variantes e linhagens | **123** |
-| Características e habilidades | **94** |
+| Características, talentos e dádivas | **375** |
+
+Os 375 registros de características se dividem em **94 características de espécie**, **212 talentos** e **69 dádivas sobrenaturais**.
 
 As magias incluem **92 truques** e **552 magias com nível**, com opções do 1º ao 10º nível. As magias de 10º nível fazem parte das regras expandidas do projeto.
+
+### Registros de apoio
+
+O compêndio **Entre Planos (Config)** contém **906 registros de apoio**. São 537 características de espécie, 363 características de classe, 1 talento e 5 magias. Esses registros ficam fora da contagem do catálogo principal.
 
 ### Subclasses por classe
 
@@ -129,7 +136,7 @@ Dungeons & Dragons e os materiais de terceiros citados pertencem aos respectivos
 
 ## Aviso de conteúdo de fã
 
-Entre Planos é um conteúdo de fã não oficial. Não foi aprovado nem apoiado pela Wizards of the Coast. Porções do material utilizado são propriedade da Wizards of the Coast. © Wizards of the Coast LLC.
+Entre Planos é um conteúdo de fã não oficial criado no âmbito da Política de Conteúdo de Fãs. Não foi aprovado nem apoiado pela Wizards of the Coast. Porções do material utilizado são propriedade da Wizards of the Coast. © Wizards of the Coast LLC.
 
 Os direitos sobre os materiais de terceiros permanecem com seus respectivos titulares.
 

@@ -2,7 +2,7 @@
   "id": "entre-planos-rework",
   "title": "Entre Planos (Rework)",
   "description": "Compêndios para Foundry VTT do projeto Entre Planos, um guia de Aventuras Compartilhadas de autoria de Yob Warz.",
-  "version": "1.4.4",
+  "version": "1.5.3",
   "esmodules": [
     "scripts/descricao.mjs"
   ],
@@ -87,7 +87,7 @@
   "readme": "https://github.com/yobwarz/entre-planos-rework/blob/entre-planos-rework/README.md",
   "url": "https://github.com/yobwarz/entre-planos-rework",
   "manifest": "https://raw.githubusercontent.com/yobwarz/entre-planos-rework/entre-planos-rework/module.json",
-  "download": "https://raw.githubusercontent.com/yobwarz/entre-planos-rework/v1.4.4/dist/entre-planos-rework.zip",
+  "download": "https://raw.githubusercontent.com/yobwarz/entre-planos-rework/v1.5.3/dist/entre-planos-rework.zip",
   "bugs": "https://github.com/yobwarz/entre-planos-rework/issues",
   "changelog": "https://github.com/yobwarz/entre-planos-rework/releases"
 }
